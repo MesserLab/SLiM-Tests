@@ -16,7 +16,7 @@ initialize() {
 // Avoid changes in the last generation, because of behavior changes that we don't want
 // to flag: specifically, substituted mutations used to have a reported frequency of 0.0
 // but now have a reported frequency of 1.0 (which seems more correct).
-1:249 late()
+1:30249 late()
 {
 	muts = sim.mutations;
 	gens = sim.subpopulations.genomes;
@@ -47,4 +47,4 @@ initialize() {
 		genSample.addMutations(mutSample);
 	}
 }
-250 late() { cat("\nTotal mutation frequencies: " + sum(sim.mutationFrequencies(NULL)) + "\n"); }
+30250 late() { cat("\nTotal mutation frequencies: " + sum(sim.mutationFrequencies(NULL)) + "\n"); }

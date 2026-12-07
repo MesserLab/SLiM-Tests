@@ -22,7 +22,7 @@ initialize() {
 	initializeRecombinationRate(1e-6);
 }
 1 late() {
-	sim.addSubpop("p1", 300);
+	sim.addSubpop("p1", 800);
 	sim.setValue("iter", 0);
 }
 3000 late() {
@@ -37,7 +37,7 @@ initialize() {
 	{
 		catn("RESTARTING...");
 		p1.setSubpopulationSize(0);
-		sim.addSubpop("p2", 300);
+		sim.addSubpop("p2", 800);
 		sim.setValue("s", s);
 		sim.setValue("iter", 1);
 		p2.haplosomes.readHaplosomesFromMS("/tmp/slim_test_roundtrip_MS.txt", m1);

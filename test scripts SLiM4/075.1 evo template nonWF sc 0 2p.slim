@@ -52,7 +52,7 @@ early() {
 	p1.fitnessScaling = (K / p1.individualCount) / (m2fit_overall * m3fit_overall);
 	p2.fitnessScaling = (K / p2.individualCount) / (m2fit_overall * m3fit_overall);
 }
-10000 late() {
+5000 late() {
 	// Estimate heterozygosity; see model 041 for comments
 	sampleSize = 100;
 	sampledIndividuals = sample(p1.individuals, sampleSize, replace=T);

@@ -14,5 +14,5 @@ initialize() {
 }
 1000 late() { p1.outputSample(10); }
 2000 late() { p1.outputSample(10); }
-2000 late() { sim.outputFixedMutations(); }
-2000 late() { cat("\nTotal mutation frequencies: " + sum(sim.mutationFrequencies(NULL)) + "\n"); }
+20000 late() { sim.outputFixedMutations(); }
+100000 late() { cat("\nTotal mutation frequencies: " + sum(sim.mutationFrequencies(NULL)) + "\n"); }

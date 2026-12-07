@@ -42,14 +42,14 @@ late() {
 		match = match[0];
 		if (!match.isSegregating & !match.isFixed)
 		{
-			//print(sim.generation + ": MATCH!");
+			//print(sim.cycle + ": MATCH!");
 			return match;
 		}
 	}
 	
 	return T;
 }
-25000 late() {
+100000 late() {
 	MUTsize = size(MUT);
 	numSeg = sum(MUT.isSegregating);
 	numFix = sum(MUT.isFixed);

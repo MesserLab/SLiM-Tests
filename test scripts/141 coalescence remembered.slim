@@ -7,11 +7,11 @@ initialize() {
 	initializeMutationRate(0);
 	initializeMutationType("m1", 0.5, "f", 0.0);
 	initializeGenomicElementType("g1", m1, 1.0);
-	initializeGenomicElement(g1, 0, 1e8-1);
+	initializeGenomicElement(g1, 0, 5e8-1);
 	initializeRecombinationRate(1e-8);
 }
 1 late() {
-	sim.addSubpop("p1", 100);
+	sim.addSubpop("p1", 200);
 }
 2:4 early() {
 	sim.treeSeqRememberIndividuals(p1.individuals);
@@ -27,6 +27,6 @@ initialize() {
 			sim.simulationFinished();
 	}
 }
-10000 late() {
+20000 late() {
 	catn("Coalescence generation: FAILED");
 }

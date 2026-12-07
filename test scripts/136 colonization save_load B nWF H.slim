@@ -7,7 +7,7 @@ initialize() {
 	initializeSLiMModelType("nonWF");
 	initializeTreeSeq();
 	//initializeSex("A");
-	defineConstant("K", 50);     // carrying capacity per subpop
+	defineConstant("K", 150);     // carrying capacity per subpop
 	defineConstant("N", 10);     // number of subpopulations
 	defineConstant("m", 0.01);   // migration rate
 	defineConstant("e", 0.1);    // subpopulation extinction rate
@@ -28,12 +28,12 @@ reproduction() {
 		sim.addSubpop(i, (i == 1) ? 10 else 0);
 	sim.setValue("iter", 0);
 }
-1000 early() {
+2000 early() {
 	catn("SAVING...");
 	sim.treeSeqOutput("/tmp/slim_trees_test.trees");
 	setSeed(seed + 1);
 }
-2000 early() {
+5000 early() {
 	s = sum(sim.mutationCounts(NULL) + sim.substitutions.size());
 	catn("s == " + s);
 	if (sim.getValue("iter") == 0)

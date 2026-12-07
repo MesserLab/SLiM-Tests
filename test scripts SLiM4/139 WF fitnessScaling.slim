@@ -25,4 +25,4 @@ initialize() {
 		if (sum(ind.genomes.countOfMutationsOfType(m1)) > 0)
 			ind.fitnessScaling = 1.0;
 }
-20000 late() { cat("\nTotal fixed mutations: " + sim.substitutions.size() + "\n"); }
+50000 late() { cat("\nTotal fixed mutations: " + sim.substitutions.size() + "\n"); }
